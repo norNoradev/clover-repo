@@ -1,0 +1,136 @@
+{
+ "advisories": [
+  {
+   "detail": "The password was passed to nmcli on its command line, where other local accounts and programs could read it for a moment.",
+   "fixed_in": "0.9.6",
+   "id": "CLOVER-2026-1",
+   "severity": "medium",
+   "title": "Wi-Fi passwords were visible to other users of the computer while connecting"
+  }
+ ],
+ "channel": "dev",
+ "commit": "5f9b5f1d7f3e3e8c3e720ed2b1136a84be1f9e2e",
+ "database": {
+  "sha256": "2d1d91074eb48cba54b2b53cb5b87f7a68655e403662042a0d54ca7cbaa3816c",
+  "size": 5092
+ },
+ "expires": "2027-01-11T12:39:11Z",
+ "format": 1,
+ "packages": {
+  "clover-admin": {
+   "file": "clover-admin-0.4.0-20261223011556-any.pkg.tar.zst",
+   "sha256": "5e19b8828ea00d0a03d0203042893af596f664ffde6ed90044799e00fdcf5d9d",
+   "size": 20602,
+   "version": "0.4.0-20261223011556"
+  },
+  "clover-ai": {
+   "file": "clover-ai-0.1.0-20261223011556-any.pkg.tar.zst",
+   "sha256": "f6d5224c6ed2e59098522f2e1e3079e1ecafd7d8ca7d01e9a0035c6b042de378",
+   "size": 4151,
+   "version": "0.1.0-20261223011556"
+  },
+  "clover-base": {
+   "file": "clover-base-0.1.0-20261223011556-any.pkg.tar.zst",
+   "sha256": "f170fe1b7b584338f7382a254480f035f0c0226bc3da0f7b6a111a50d819ca36",
+   "size": 9624,
+   "version": "0.1.0-20261223011556"
+  },
+  "clover-branding": {
+   "file": "clover-branding-0.1.0-20261223011556-any.pkg.tar.zst",
+   "sha256": "7f7704f4b3b717f34f3c3941be426dbff4081807bf223014dd5e626aef3fd018",
+   "size": 890357,
+   "version": "0.1.0-20261223011556"
+  },
+  "clover-center": {
+   "file": "clover-center-0.4.0-20261223011556-any.pkg.tar.zst",
+   "sha256": "11a1e68683dae80965e68c46dcd499ccc3c13a6ac25c8a1aaa8861b963722f42",
+   "size": 98898,
+   "version": "0.4.0-20261223011556"
+  },
+  "clover-desktop": {
+   "file": "clover-desktop-0.1.0-20261223011556-any.pkg.tar.zst",
+   "sha256": "1bb546c7bb3eda853d2bbfdb84f8ff56f2959a014b0b2834762e1b520f24b307",
+   "size": 82145,
+   "version": "0.1.0-20261223011556"
+  },
+  "clover-hyprbars": {
+   "file": "clover-hyprbars-0.57.2.r0.f2747de-20261223011556-x86_64.pkg.tar.zst",
+   "sha256": "6a1646c69fe035d689bb855cf15ab450f9c868a92f06857d769d45e6aa89b135",
+   "size": 167138,
+   "version": "0.57.2.r0.f2747de-20261223011556"
+  },
+  "clover-keyring": {
+   "file": "clover-keyring-20261114-20261223011556-any.pkg.tar.zst",
+   "sha256": "fbd55709d9bedee814024cf81a08f3d89778d8cac581a4312b13a579c7575aad",
+   "size": 5169,
+   "version": "20261114-20261223011556"
+  },
+  "clover-leaf": {
+   "file": "clover-leaf-1.0.0-20261223011556-x86_64.pkg.tar.zst",
+   "sha256": "35811c9ed133769d4fc58e5d93dcdc0631e829468ed4f70f4c4bd2aae8cbcbc7",
+   "size": 79688678,
+   "version": "1.0.0-20261223011556"
+  },
+  "clover-recovery": {
+   "file": "clover-recovery-0.1.0-20261223011556-any.pkg.tar.zst",
+   "sha256": "f19513b07cdb7b6a61e8bbf95904064ded775c334f6069d3d7704ccc79ce22a0",
+   "size": 87487,
+   "version": "0.1.0-20261223011556"
+  },
+  "clover-security": {
+   "file": "clover-security-0.2.0-20261223011556-any.pkg.tar.zst",
+   "sha256": "7c8b5c8a41624eef629ce5fd16f83478c29325c46a1c7180d9bb179b3869698a",
+   "size": 21022,
+   "version": "0.2.0-20261223011556"
+  },
+  "clover-theme-classic": {
+   "file": "clover-theme-classic-0.1.0-20261223011556-any.pkg.tar.zst",
+   "sha256": "780637ed084494fbcebf870be77a7f1f250dca71a7c5842d5a2188add5f45253",
+   "size": 859406,
+   "version": "0.1.0-20261223011556"
+  },
+  "clover-theme-mac": {
+   "file": "clover-theme-mac-0.1.0-20261223011556-any.pkg.tar.zst",
+   "sha256": "2855dd8ce2e48be72107c3261004213d2bc24ab6fa93818310f4a54e3e4800ce",
+   "size": 11561794,
+   "version": "0.1.0-20261223011556"
+  },
+  "clover-theme-windows": {
+   "file": "clover-theme-windows-0.1.0-20261223011556-any.pkg.tar.zst",
+   "sha256": "db595ec6110cb4dd0750941f04640b296ea976f3b88e4db85838316069ed8489",
+   "size": 12485120,
+   "version": "0.1.0-20261223011556"
+  },
+  "clover-tools": {
+   "file": "clover-tools-0.4.0-20261223011556-any.pkg.tar.zst",
+   "sha256": "99ea5c8bb55eb07b58bee5b70b00950e0dea6daac3b7634cd9f4e814a2ad5d37",
+   "size": 600954,
+   "version": "0.4.0-20261223011556"
+  },
+  "clover-vmtools": {
+   "file": "clover-vmtools-0.2.0-20261223011556-any.pkg.tar.zst",
+   "sha256": "0602b28a2da8e920c3e51970bd3ca484a3b727f12641cc4d8309f7f830a87ccf",
+   "size": 78116,
+   "version": "0.2.0-20261223011556"
+  }
+ },
+ "published": "2026-12-28T12:39:11Z",
+ "serial": 20261228123911,
+ "sources": {
+  "clover-admin": "4f06f69df33b2dc412ac4303e86342f268212c69104eb6144376d691af0ee53b",
+  "clover-base": "2872f06394955d468b2d9441f506c614d3a811c6472e033b7d085c46a8c76c93",
+  "clover-branding": "ff8e221cecee31d237c6c0ac17b8ecae849e3adb4eb52c84f11d1a2b63f3e802",
+  "clover-center": "e0bc567c28920b46971169a5495624667927105441d450adb2a6dd8f55e06405",
+  "clover-desktop": "eae5500b53437058001d6ca7e4783024c060b78846a68369145fa545cb961082",
+  "clover-hyprbars": "2752130f01ecbd786ac13a520314685d85a2425c6c3177801185389ce75da39a",
+  "clover-keyring": "6e89bd599f57bde29b312866e1ee7d735a9b05864ac9db246bd4d435969c8c7c",
+  "clover-leaf": "230e48d1a113b0cedcf8f1305a47586f405f241d9d6872f74c0289b0a8a60b29",
+  "clover-recovery": "ff8f345f94682825c08ac06479ad478f48fcbb7c7811c7f7d744470c986c25fc",
+  "clover-security": "94d40c3422ee8b64bf075206f4ae507bca99d343057aba33eba61279325856b4",
+  "clover-theme-classic": "e337c8ddeecfa774d970a206a686316fb270674b372bd229122c8e407e29da00",
+  "clover-theme-mac": "0340002e97ca7c7558c6c12a09295d4323938525b275721924ee4393939d8d2a",
+  "clover-theme-windows": "7bfb7d1bae3f5e0be095e879994467b0eb871882bd385c15bf2fd297655af469",
+  "clover-tools": "d1f2a05e70dd5c021ab65b5598234596ce30d7963ed272f9ad2dbadbb15f103d",
+  "clover-vmtools": "8a8e9456b12cf7e54c50f68fcaee96c7043efc717d9d5b4668529f12d7399693"
+ }
+}

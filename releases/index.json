@@ -1,0 +1,443 @@
+{
+ "advisories": [
+  {
+   "detail": "The password was passed to nmcli on its command line, where other local accounts and programs could read it for a moment.",
+   "fixed_in": "0.9.6",
+   "id": "CLOVER-2026-1",
+   "severity": "medium",
+   "title": "Wi-Fi passwords were visible to other users of the computer while connecting"
+  }
+ ],
+ "format": 1,
+ "releases": [
+  {
+   "arch_date": "2026/12/21",
+   "branch": "release-0.9.5-20261221054655",
+   "commit": "dd4a79882f4786226d78b07b80712c81cda27559",
+   "files": {
+    "arch-versions.json.gz": {
+     "sha256": "3379948eca26e659bbbc66b7437e1d0fd79a4f0cb51a9c7cb6d3ab81e2f45292",
+     "size": 124329
+    },
+    "clover-admin-0.4.0-20261221054655-any.pkg.tar.zst": {
+     "sha256": "5e8e079aa328b52ef013cacfff9d5eefc560d782d8659777f4833c4fa1e33bfa",
+     "size": 20094
+    },
+    "clover-admin-0.4.0-20261221054655-any.pkg.tar.zst.sig": {
+     "sha256": "9372cc2104df02276ae5cea547c6ecf6bd3c9ef5311579b1c0ab42ba0086ee50",
+     "size": 119
+    },
+    "clover-ai-0.1.0-20261221054655-any.pkg.tar.zst": {
+     "sha256": "400939c46493c25fec581175fef78d866540c8f419e5b91eba635b238b42932b",
+     "size": 4137
+    },
+    "clover-ai-0.1.0-20261221054655-any.pkg.tar.zst.sig": {
+     "sha256": "b8306629c6a42a35d6fe229f4f6302fdda92144d5f92b692bedbeea278677425",
+     "size": 119
+    },
+    "clover-base-0.1.0-20261221054655-any.pkg.tar.zst": {
+     "sha256": "867aaf3c8369c142d092d669f9b6ebe6545c2d7b2d130daea69d4c9b1f125b5f",
+     "size": 9616
+    },
+    "clover-base-0.1.0-20261221054655-any.pkg.tar.zst.sig": {
+     "sha256": "178f60de3fcbd43c2dc65b23cfb56bd1b0b5ebbefed685c4258f1b7c618333ae",
+     "size": 119
+    },
+    "clover-branding-0.1.0-20261221054655-any.pkg.tar.zst": {
+     "sha256": "7bb174cdf73cb3b79b850d2845b78a1c3b338514d799e0b7d000673805695f1f",
+     "size": 890360
+    },
+    "clover-branding-0.1.0-20261221054655-any.pkg.tar.zst.sig": {
+     "sha256": "5ba61e8cb908c5baf4cdebf90762d55cb1ab6f9fa75c318c48e4b2e08c1bceab",
+     "size": 119
+    },
+    "clover-center-0.4.0-20261221054655-any.pkg.tar.zst": {
+     "sha256": "ea14b70f711c48c3b2c714dd615b473793c1fe8a5213fa994d6082892f80369c",
+     "size": 92592
+    },
+    "clover-center-0.4.0-20261221054655-any.pkg.tar.zst.sig": {
+     "sha256": "4ea3c61306bd8fdf43b600e3fc2e72f559f72782860cc739b26367c27ce9b410",
+     "size": 119
+    },
+    "clover-desktop-0.1.0-20261221054655-any.pkg.tar.zst": {
+     "sha256": "a2e0416823b57edffb0e78e01fca1b992251c5c7fa5c3787f11512e736e2177c",
+     "size": 72069
+    },
+    "clover-desktop-0.1.0-20261221054655-any.pkg.tar.zst.sig": {
+     "sha256": "a953395b510ffa1ec8d5609c3bee0f669b5bfa46600cf3d554cad6f174698a93",
+     "size": 119
+    },
+    "clover-hyprbars-0.57.2.r0.f2747de-20261221054655-x86_64.pkg.tar.zst": {
+     "sha256": "11cbf7eeb1a5f969b332f73fdf318d3488d1a188247f2a780c6d5023be6a4264",
+     "size": 167132
+    },
+    "clover-hyprbars-0.57.2.r0.f2747de-20261221054655-x86_64.pkg.tar.zst.sig": {
+     "sha256": "dc4f15ef3711a22d62b6883e640fbd0b9b7ad67c083e58e380348a213fd72e83",
+     "size": 119
+    },
+    "clover-keyring-20261114-20261221054655-any.pkg.tar.zst": {
+     "sha256": "a552bb2ec1760ed3af019d5cf8fcd8dfaee134ed567dd79f1d843f2e3067e175",
+     "size": 5158
+    },
+    "clover-keyring-20261114-20261221054655-any.pkg.tar.zst.sig": {
+     "sha256": "bb00fb4d1691d43973fa83329d94025b5b20485129a38ed04d4f7bdf65de1099",
+     "size": 119
+    },
+    "clover-leaf-1.0.0-20261221054655-x86_64.pkg.tar.zst": {
+     "sha256": "67a65ccbcbd0377a3c350b81608e45ba76232c463dfffc157d1bc87bc034dc28",
+     "size": 100355027
+    },
+    "clover-leaf-1.0.0-20261221054655-x86_64.pkg.tar.zst.sig": {
+     "sha256": "76afa5fec25b0af161c425e8b39bd74335a54f8515f1aeb765412eaa11a44b61",
+     "size": 119
+    },
+    "clover-security-0.2.0-20261221054655-any.pkg.tar.zst": {
+     "sha256": "4dd0fd442da312e847a819d5d5b9445fa13da39154d6a45ab5d2dc01ac16fddd",
+     "size": 21016
+    },
+    "clover-security-0.2.0-20261221054655-any.pkg.tar.zst.sig": {
+     "sha256": "8ef9ee5741748f405d79b57be510c56539c475efc3714b9f81f491d81de2820e",
+     "size": 119
+    },
+    "clover-theme-classic-0.1.0-20261221054655-any.pkg.tar.zst": {
+     "sha256": "a85fc0be81da0f5c3a5d72df94cd1ecc32ab5d95b6249ba6c1ddcd924a7e7c35",
+     "size": 858635
+    },
+    "clover-theme-classic-0.1.0-20261221054655-any.pkg.tar.zst.sig": {
+     "sha256": "c3e21b75d6713c02dfc9a21066fe51c7742d5f48a1980b3a9a6076ef013ca694",
+     "size": 119
+    },
+    "clover-theme-mac-0.1.0-20261221054655-any.pkg.tar.zst": {
+     "sha256": "50fe3739b46331492c2aeeb9a79eaf42dd4a7c296cdaa8c511856cdd7788b8c3",
+     "size": 11560018
+    },
+    "clover-theme-mac-0.1.0-20261221054655-any.pkg.tar.zst.sig": {
+     "sha256": "ea729dc2ac9a0a10b606a9ab262ea26053e28e324de88a65e413f381b379b5f9",
+     "size": 119
+    },
+    "clover-theme-windows-0.1.0-20261221054655-any.pkg.tar.zst": {
+     "sha256": "2c0b30f34ebe8beaf059b43a568c0106a6352ae5e73e066602d9009f4bfb713a",
+     "size": 12484686
+    },
+    "clover-theme-windows-0.1.0-20261221054655-any.pkg.tar.zst.sig": {
+     "sha256": "df8aa0f94c7e4fe6612932076a2bdd7cfbd21eef813bdb334300ee489dde1a84",
+     "size": 119
+    },
+    "clover-tools-0.4.0-20261221054655-any.pkg.tar.zst": {
+     "sha256": "8efa6b807e59be3cfb725dc1147d3586715f85f596ffc09cc4c6054a326a6128",
+     "size": 580903
+    },
+    "clover-tools-0.4.0-20261221054655-any.pkg.tar.zst.sig": {
+     "sha256": "904acb3a427a490ca8215d15b95ae931e40f6afb363091e7c8925de894ae85ed",
+     "size": 119
+    },
+    "clover-vmtools-0.2.0-20261221054655-any.pkg.tar.zst": {
+     "sha256": "1fb372d96d101e009963359ba57e5b03cef2f0515f548c28d4c0119e641ea8e7",
+     "size": 77491
+    },
+    "clover-vmtools-0.2.0-20261221054655-any.pkg.tar.zst.sig": {
+     "sha256": "b120823881a8f271455e26e73dd11a5a02744078816bb97ccd2b68c1e74d1174",
+     "size": 119
+    },
+    "clover.db": {
+     "sha256": "b2e837ae45b1de89bcbbd7e6dd11798aafa90c2081dbe71d080b645023e1fde2",
+     "size": 4830
+    },
+    "clover.db.sig": {
+     "sha256": "f42a10aa16f4ddcc6c2343280f4b1dc6980df7f4d419a75587f8125d3243fae1",
+     "size": 119
+    }
+   },
+   "version": "0.9.5"
+  },
+  {
+   "arch_date": "2026/12/22",
+   "branch": "release-0.10.0-20261222205835",
+   "commit": "5962c5f08f6c541608d74d0ea11f17d7882dea95",
+   "files": {
+    "arch-versions.json.gz": {
+     "sha256": "ebfef01b25089dcecd93e59d46fb3a8ff56c0d6045f85c9290ed1eb10cad0892",
+     "size": 124333
+    },
+    "clover-admin-0.4.0-20261222205835-any.pkg.tar.zst": {
+     "sha256": "585793741d8db0cd53924d01ff8d2f9e62ec236686ed1b9e880b566643ced172",
+     "size": 20536
+    },
+    "clover-admin-0.4.0-20261222205835-any.pkg.tar.zst.sig": {
+     "sha256": "61b96d6c5f22faa6f3ba908003d6f03cf36e9f2d949553ba857591314da029da",
+     "size": 119
+    },
+    "clover-ai-0.1.0-20261222205835-any.pkg.tar.zst": {
+     "sha256": "ae7e2bc897e9be823f318d9473400ad8522b0cf31f37a705039419c605958655",
+     "size": 4142
+    },
+    "clover-ai-0.1.0-20261222205835-any.pkg.tar.zst.sig": {
+     "sha256": "5f2b63d68240dda457970572322015d644b4327581df731fc2b07dc2c0a9742b",
+     "size": 119
+    },
+    "clover-base-0.1.0-20261222205835-any.pkg.tar.zst": {
+     "sha256": "57dfa4f693d1fadda3f88d822b202d91d911721aea9741ddd90c7e419abf869c",
+     "size": 9619
+    },
+    "clover-base-0.1.0-20261222205835-any.pkg.tar.zst.sig": {
+     "sha256": "f1edac3488d0ff64aaa78c67101d3ca593bfd705fba5109d7afcc975606c409f",
+     "size": 119
+    },
+    "clover-branding-0.1.0-20261222205835-any.pkg.tar.zst": {
+     "sha256": "5ac1215a030e2b58a5bdb66e3d66116f9597f67f015656b7297235f8b151a47d",
+     "size": 890358
+    },
+    "clover-branding-0.1.0-20261222205835-any.pkg.tar.zst.sig": {
+     "sha256": "d62ae9f4227e691fc4c486bccca4aa2e676008fd495536f87e33462b871ae112",
+     "size": 119
+    },
+    "clover-center-0.4.0-20261222205835-any.pkg.tar.zst": {
+     "sha256": "c075b52a1b082fea8f609c983db4d6bc0a182c7f18c93f86ab8c177cad17449c",
+     "size": 97577
+    },
+    "clover-center-0.4.0-20261222205835-any.pkg.tar.zst.sig": {
+     "sha256": "6c8f3a22e52827897b43d4f20425949b6bba9173b131b9ab9c44812690a6e4d2",
+     "size": 119
+    },
+    "clover-desktop-0.1.0-20261222205835-any.pkg.tar.zst": {
+     "sha256": "e0f65aeae4703d2ed10fb31c6ba19ac1105783d44cba31aed7223148ba907195",
+     "size": 81860
+    },
+    "clover-desktop-0.1.0-20261222205835-any.pkg.tar.zst.sig": {
+     "sha256": "34c0ad093abee5fdf8a00c1e5c2b904809983b748665b4bc6c02ff2551a7f0d6",
+     "size": 119
+    },
+    "clover-hyprbars-0.57.2.r0.f2747de-20261222205835-x86_64.pkg.tar.zst": {
+     "sha256": "a11927ff9ef76aa84540dd2f91b363043ef51ebc34e77f0d7f99a9debf6e6b4b",
+     "size": 167120
+    },
+    "clover-hyprbars-0.57.2.r0.f2747de-20261222205835-x86_64.pkg.tar.zst.sig": {
+     "sha256": "7aae8e428644e1e00d9bd95364b9ce2db348677c440a6278b5d7d4d070aa53a6",
+     "size": 119
+    },
+    "clover-keyring-20261114-20261222205835-any.pkg.tar.zst": {
+     "sha256": "85ff455eb35fb77f979d574126c5c16b63c9f16026808e7a0ca46fce3e5800a3",
+     "size": 5163
+    },
+    "clover-keyring-20261114-20261222205835-any.pkg.tar.zst.sig": {
+     "sha256": "a6974cc7c4ea32335cc3d67e5bde6aef88a93d8f5abb87651733241b2a5966e1",
+     "size": 119
+    },
+    "clover-leaf-1.0.0-20261222205835-x86_64.pkg.tar.zst": {
+     "sha256": "65c32655847da74b957ac91779a9c9aa935089b74ffd57d5398ac2d4fe47a6f8",
+     "size": 79688729
+    },
+    "clover-leaf-1.0.0-20261222205835-x86_64.pkg.tar.zst.sig": {
+     "sha256": "ab1ca793c1ce59742e87aefff28366ef694ad851afcde5fe168734c51232ac52",
+     "size": 119
+    },
+    "clover-security-0.2.0-20261222205835-any.pkg.tar.zst": {
+     "sha256": "d03c44baa2220a12739affbc4f3ffaa573b7ad951f8061a1db79ab6db7183378",
+     "size": 21006
+    },
+    "clover-security-0.2.0-20261222205835-any.pkg.tar.zst.sig": {
+     "sha256": "0ae9b9466b02d90ff61f85b02784bd8b7fdb780e8f57b615b15d3ca81e40df95",
+     "size": 119
+    },
+    "clover-theme-classic-0.1.0-20261222205835-any.pkg.tar.zst": {
+     "sha256": "26017aa779f97548171dd4772b37dceea85bc14d1249e283941f5bec025a0c52",
+     "size": 859379
+    },
+    "clover-theme-classic-0.1.0-20261222205835-any.pkg.tar.zst.sig": {
+     "sha256": "5a220bb185d0cff43a929195e97e555effc4205081620bd054845213ebb3aa86",
+     "size": 119
+    },
+    "clover-theme-mac-0.1.0-20261222205835-any.pkg.tar.zst": {
+     "sha256": "ebca649edabd220a1f582601c7cc5af52361e174953d68bbaf9240f7f7f6ba14",
+     "size": 11560682
+    },
+    "clover-theme-mac-0.1.0-20261222205835-any.pkg.tar.zst.sig": {
+     "sha256": "bc040622317ca39002e8bcef084517f78b053d2e7220d8ecae5557b7776fe644",
+     "size": 119
+    },
+    "clover-theme-windows-0.1.0-20261222205835-any.pkg.tar.zst": {
+     "sha256": "cdf7bf24a2f88f5034a7d0e256969a7d2bc0651b2ee366e88dc1865d7719df9c",
+     "size": 12485005
+    },
+    "clover-theme-windows-0.1.0-20261222205835-any.pkg.tar.zst.sig": {
+     "sha256": "74e2288926490519f7dc173e32463fe061bb119e344d9bc464b946f33045e87a",
+     "size": 119
+    },
+    "clover-tools-0.4.0-20261222205835-any.pkg.tar.zst": {
+     "sha256": "949257115e73a78bc5bf1e4137e02a9e3dddf0819760e2310b820ae0bb9ad7da",
+     "size": 599869
+    },
+    "clover-tools-0.4.0-20261222205835-any.pkg.tar.zst.sig": {
+     "sha256": "c15ba464901b4e05301e62d651865c8f2c0b28acf87660744d6dab6c5568847b",
+     "size": 119
+    },
+    "clover-vmtools-0.2.0-20261222205835-any.pkg.tar.zst": {
+     "sha256": "ac3187f48657d81e024a8f6d68dffaf63a9c0f8eb0c8d27564440839dc98a839",
+     "size": 77590
+    },
+    "clover-vmtools-0.2.0-20261222205835-any.pkg.tar.zst.sig": {
+     "sha256": "92ec7f64937a932c05a12c9f564fe8c30b14ab7a4e79d1389cd4a24c441ae2b4",
+     "size": 119
+    },
+    "clover.db": {
+     "sha256": "102001f5aba8afb9092029e684548e88a972433bb4ff3f4fed4f9df71c993555",
+     "size": 4823
+    },
+    "clover.db.sig": {
+     "sha256": "6a106091aa6e6286f24a5a8de924b168c3e9ad5fe4f832330c62ec5c34838097",
+     "size": 119
+    }
+   },
+   "version": "0.10.0"
+  },
+  {
+   "arch_date": "2026/12/22",
+   "branch": "release-0.11.0-20261223011556",
+   "commit": "5f9b5f1d7f3e3e8c3e720ed2b1136a84be1f9e2e",
+   "files": {
+    "arch-versions.json.gz": {
+     "sha256": "ebfef01b25089dcecd93e59d46fb3a8ff56c0d6045f85c9290ed1eb10cad0892",
+     "size": 124333
+    },
+    "clover-admin-0.4.0-20261223011556-any.pkg.tar.zst": {
+     "sha256": "5e19b8828ea00d0a03d0203042893af596f664ffde6ed90044799e00fdcf5d9d",
+     "size": 20602
+    },
+    "clover-admin-0.4.0-20261223011556-any.pkg.tar.zst.sig": {
+     "sha256": "9348eeb6161d71b0ab62339851ac55ad64fa7576993edbe24a6d7e5d51d84740",
+     "size": 119
+    },
+    "clover-ai-0.1.0-20261223011556-any.pkg.tar.zst": {
+     "sha256": "f6d5224c6ed2e59098522f2e1e3079e1ecafd7d8ca7d01e9a0035c6b042de378",
+     "size": 4151
+    },
+    "clover-ai-0.1.0-20261223011556-any.pkg.tar.zst.sig": {
+     "sha256": "c44b89ce55c979ac3eb87febd90c8ecbe717a6b089bc45048516b969a265cafd",
+     "size": 119
+    },
+    "clover-base-0.1.0-20261223011556-any.pkg.tar.zst": {
+     "sha256": "f170fe1b7b584338f7382a254480f035f0c0226bc3da0f7b6a111a50d819ca36",
+     "size": 9624
+    },
+    "clover-base-0.1.0-20261223011556-any.pkg.tar.zst.sig": {
+     "sha256": "058fb5fdeb9bffe6eef3ce91273d3434d7a1d6774dfcbbf143b78dd156c25a33",
+     "size": 119
+    },
+    "clover-branding-0.1.0-20261223011556-any.pkg.tar.zst": {
+     "sha256": "7f7704f4b3b717f34f3c3941be426dbff4081807bf223014dd5e626aef3fd018",
+     "size": 890357
+    },
+    "clover-branding-0.1.0-20261223011556-any.pkg.tar.zst.sig": {
+     "sha256": "d18b0c24afac182c7f273b7942b29a13efaebf01c145b3099bb1feb9caf54067",
+     "size": 119
+    },
+    "clover-center-0.4.0-20261223011556-any.pkg.tar.zst": {
+     "sha256": "11a1e68683dae80965e68c46dcd499ccc3c13a6ac25c8a1aaa8861b963722f42",
+     "size": 98898
+    },
+    "clover-center-0.4.0-20261223011556-any.pkg.tar.zst.sig": {
+     "sha256": "a2d447c6d94962c5513792f51d3d0156840fe611fbbf16414c97acc4d0588186",
+     "size": 119
+    },
+    "clover-desktop-0.1.0-20261223011556-any.pkg.tar.zst": {
+     "sha256": "1bb546c7bb3eda853d2bbfdb84f8ff56f2959a014b0b2834762e1b520f24b307",
+     "size": 82145
+    },
+    "clover-desktop-0.1.0-20261223011556-any.pkg.tar.zst.sig": {
+     "sha256": "ecba5d69e0a3f48e11ee9a9c6f281d8e4ac9633d7fa28177e64bfa39718ee8cd",
+     "size": 119
+    },
+    "clover-hyprbars-0.57.2.r0.f2747de-20261223011556-x86_64.pkg.tar.zst": {
+     "sha256": "6a1646c69fe035d689bb855cf15ab450f9c868a92f06857d769d45e6aa89b135",
+     "size": 167138
+    },
+    "clover-hyprbars-0.57.2.r0.f2747de-20261223011556-x86_64.pkg.tar.zst.sig": {
+     "sha256": "51902c47c7248fdc5e0b0b335bf365195a4447d044fb8ea1446eabf6a1bcfaca",
+     "size": 119
+    },
+    "clover-keyring-20261114-20261223011556-any.pkg.tar.zst": {
+     "sha256": "fbd55709d9bedee814024cf81a08f3d89778d8cac581a4312b13a579c7575aad",
+     "size": 5169
+    },
+    "clover-keyring-20261114-20261223011556-any.pkg.tar.zst.sig": {
+     "sha256": "e4467e6db9351ba2903bc58de91f5c0aa3a358819c1f4c09c8c43184e09acacd",
+     "size": 119
+    },
+    "clover-leaf-1.0.0-20261223011556-x86_64.pkg.tar.zst": {
+     "sha256": "35811c9ed133769d4fc58e5d93dcdc0631e829468ed4f70f4c4bd2aae8cbcbc7",
+     "size": 79688678
+    },
+    "clover-leaf-1.0.0-20261223011556-x86_64.pkg.tar.zst.sig": {
+     "sha256": "d469284e1ae85a634ef016a155130ded8132841179b2ace62937e86cd6c9b65b",
+     "size": 119
+    },
+    "clover-recovery-0.1.0-20261223011556-any.pkg.tar.zst": {
+     "sha256": "f19513b07cdb7b6a61e8bbf95904064ded775c334f6069d3d7704ccc79ce22a0",
+     "size": 87487
+    },
+    "clover-recovery-0.1.0-20261223011556-any.pkg.tar.zst.sig": {
+     "sha256": "ec016e9c918a14d8b45e64a7c18db84486ad326f8955438b44374c6a52c93fe0",
+     "size": 119
+    },
+    "clover-security-0.2.0-20261223011556-any.pkg.tar.zst": {
+     "sha256": "7c8b5c8a41624eef629ce5fd16f83478c29325c46a1c7180d9bb179b3869698a",
+     "size": 21022
+    },
+    "clover-security-0.2.0-20261223011556-any.pkg.tar.zst.sig": {
+     "sha256": "8a80da84b5542ac9c3a32c215ebbb9724728b9252d7142f89a930cedabbd96cd",
+     "size": 119
+    },
+    "clover-theme-classic-0.1.0-20261223011556-any.pkg.tar.zst": {
+     "sha256": "780637ed084494fbcebf870be77a7f1f250dca71a7c5842d5a2188add5f45253",
+     "size": 859406
+    },
+    "clover-theme-classic-0.1.0-20261223011556-any.pkg.tar.zst.sig": {
+     "sha256": "93ccda429ae0a5b741d81944305d1b83f35408b28ebee83a4559b77b044aaf68",
+     "size": 119
+    },
+    "clover-theme-mac-0.1.0-20261223011556-any.pkg.tar.zst": {
+     "sha256": "2855dd8ce2e48be72107c3261004213d2bc24ab6fa93818310f4a54e3e4800ce",
+     "size": 11561794
+    },
+    "clover-theme-mac-0.1.0-20261223011556-any.pkg.tar.zst.sig": {
+     "sha256": "69b87fee842e83ce9c7f9b8cbffdf91cfde977cd779cb4dc1995f70888140546",
+     "size": 119
+    },
+    "clover-theme-windows-0.1.0-20261223011556-any.pkg.tar.zst": {
+     "sha256": "db595ec6110cb4dd0750941f04640b296ea976f3b88e4db85838316069ed8489",
+     "size": 12485120
+    },
+    "clover-theme-windows-0.1.0-20261223011556-any.pkg.tar.zst.sig": {
+     "sha256": "1b97870364ef0007eda85d91d311ab0c63d80c4e9fed8c228dfe65b7db0bbb9d",
+     "size": 119
+    },
+    "clover-tools-0.4.0-20261223011556-any.pkg.tar.zst": {
+     "sha256": "99ea5c8bb55eb07b58bee5b70b00950e0dea6daac3b7634cd9f4e814a2ad5d37",
+     "size": 600954
+    },
+    "clover-tools-0.4.0-20261223011556-any.pkg.tar.zst.sig": {
+     "sha256": "d5df2e1cfe373aca8e5ee67c48e8468f3858c32ac767c5c5a19f8780fa4a6507",
+     "size": 119
+    },
+    "clover-vmtools-0.2.0-20261223011556-any.pkg.tar.zst": {
+     "sha256": "0602b28a2da8e920c3e51970bd3ca484a3b727f12641cc4d8309f7f830a87ccf",
+     "size": 78116
+    },
+    "clover-vmtools-0.2.0-20261223011556-any.pkg.tar.zst.sig": {
+     "sha256": "89de9da0c93650c85f8cae84d0769a5fbe2f89f12a466de29c50cbe8df5483b2",
+     "size": 119
+    },
+    "clover.db": {
+     "sha256": "78adb866a09069d1167b351155a00ea835419a1652e19bb5da6ece87d6b2e0ea",
+     "size": 5094
+    },
+    "clover.db.sig": {
+     "sha256": "cce8ebac56f05fdc9607371ffbd9e4715aee595fbb9faf98a71780dd456f6e50",
+     "size": 119
+    }
+   },
+   "version": "0.11.0"
+  }
+ ],
+ "updated": "2026-12-28T14:01:06Z"
+}
